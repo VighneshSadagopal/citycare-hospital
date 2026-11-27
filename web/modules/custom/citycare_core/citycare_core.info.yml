@@ -1,0 +1,5 @@
+name: 'CityCare Core'
+type: module
+description: 'Base module for the CityCare Hospital site. Feature modules depend on it.'
+package: CityCare
+core_version_requirement: ^11
