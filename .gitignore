@@ -42,3 +42,7 @@
 /node_modules/
 .DS_Store
 .idea/
+
+# Per-developer BMad settings and output
+/_bmad/config.user.toml
+/_bmad-output/

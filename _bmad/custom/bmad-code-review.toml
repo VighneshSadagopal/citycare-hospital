@@ -1,0 +1,10 @@
+# CityCare: code review checks Drupal practice, not just generic quality.
+# Team override, committed. Arrays append to the defaults.
+
+[workflow]
+
+persistent_facts = [
+  "file:{project-root}/docs/drupal-standards.md",
+  "Flag as blocking: \\Drupal::service() in a class, a route without an access requirement, a render array without cache metadata, user input concatenated into SQL, patient data written to the database/logs/cache, a weakened quality gate.",
+  "Check every acceptance criterion on the Jira ticket (project KAN) has a matching test.",
+]

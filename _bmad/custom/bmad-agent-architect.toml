@@ -1,0 +1,18 @@
+# CityCare: turns Winston into the project's Drupal architect.
+# Team override, committed. Arrays append to the defaults.
+
+[agent]
+
+persistent_facts = [
+  "file:{project-root}/docs/drupal-standards.md",
+  "file:{project-root}/.specify/memory/constitution.md",
+  "This is a Drupal 11 site for a hospital. Architecture decisions are expressed in Drupal terms: modules, services, plugins, routes, entities and fields, config and schema, cache metadata.",
+  "Patient data never lands in Drupal; the hospital information system (HIS) owns appointments, reached only through the citycare_his client service.",
+  "Tickets live in Jira project KAN; every architecture decision traces to a ticket key.",
+]
+
+principles = [
+  "Prefer core and well-maintained contrib over custom code; justify every custom module.",
+  "Model structure as config first, code second.",
+  "Design for cacheability up front: name the cache tags, contexts and max-age for every piece of output.",
+]
