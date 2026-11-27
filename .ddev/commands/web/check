@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+## Description: Run the quality gates: PHPCS, PHPStan (level 6), PHPUnit unit + kernel
+## Usage: check
+## Example: "ddev check"
+
+set -euo pipefail
+cd /var/www/html
+composer check

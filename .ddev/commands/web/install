@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+## Description: Install CityCare from config (first run: standard install + config export)
+## Usage: install
+## Example: "ddev install"
+
+set -euo pipefail
+cd /var/www/html
+bash scripts/install.sh
