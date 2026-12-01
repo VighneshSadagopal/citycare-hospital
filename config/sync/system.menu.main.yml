@@ -1,0 +1,10 @@
+uuid: 79dd0965-adb9-4c96-9ebc-6f0e0f3cf0b8
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: Q2Ra3jfoIVk0f3SjxJX61byRQFVBAbpzYDQOiY-kno8
+id: main
+label: 'Main navigation'
+description: 'Site section links'
+locked: true

@@ -46,3 +46,5 @@
 # Per-developer BMad settings and output
 /_bmad/config.user.toml
 /_bmad-output/
+/.editorconfig
+/.gitattributes
